@@ -126,7 +126,10 @@ Feel free to check my repositories to see the projects I've done in each of thes
 # GitHub Stats:
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=DasReyxr&theme=dracula&hide_border=false" alt="GitHub Streak" /><br/>
+  <img
+    src="https://streak-stats.demolab.com/?user=DasReyxr&theme=dracula&hide_border=false"
+    alt="GitHub Streak"
+  />
 </p>
 
 ### Random Dev Quote
