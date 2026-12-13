@@ -42,12 +42,14 @@
       "course": "Embedded Systems",
       "course_es": "Sistemas Embebidos"
     },
-    // {
-    //   "title": "SCADA System for Industrial PLC",
-    //   "description": "Designed a low-cost SCADA system connecting a Linux-based industrial PLC to Node-RED for real-time HMI monitoring, with secure remote access over a WireGuard mesh VPN.",
-    //   "course": "Industrial Control",
-    //   "course_es": "Control Industrial"
-    // },
+    /* SCADA oculto por ahora; quita los marcadores de comentario para volver a mostrarlo
+    {
+      "title": "SCADA System for Industrial PLC",
+      "description": "Designed a low-cost SCADA system connecting a Linux-based industrial PLC to Node-RED for real-time HMI monitoring, with secure remote access over a WireGuard mesh VPN.",
+      "course": "Industrial Control",
+      "course_es": "Control Industrial"
+    },
+    */
     {
       "title": "Orange Pi 4 Pro Robotic Arm Control",
       "description": "Built a 4-servo robotic arm driven by an Orange Pi 4 Pro, controlled with a DualShock 4 gamepad and MediaPipe-based computer vision; designed the PCB and developed the control software.",
@@ -55,7 +57,7 @@
       "course_es": "Sistemas Embebidos con Linux"
     },
     {
-      "title": "nRF905 RF Board",
+      "title": "nRF905 RF Board (911 MHz)",
       "description": "Designed and fabricated a 911 MHz nRF905 RF board in KiCad as an auditing student in a graduate-level Signal Integrity course, applying RF layout and signal integrity practices.",
       "course": "Signal Integrity and ATP",
       "course_es": "Signal Integrity y ATP"
@@ -68,16 +70,22 @@
     },
     {
       "title": "FPV Flight Controller Board Debugging",
+      "course" : "Hobby", 
       "description": "Assembled an FPV quadcopter running Betaflight on an STM32F103 flight controller; diagnosed and resolved hardware faults on non-standard clone boards."
     },
+/*
     {
       "title": "Self-Hosted Homelab Infrastructure",
       "description": "Built and maintain a self-hosted Linux NAS running containerized services (Home Assistant, local storage, media streaming) with Docker."
     },
+    */
+
+/*
     {
       "title": "Workflow Automation & DevTools",
       "description": "Developed Python and Playwright scrapers and automation tools using the Chrome DevTools Protocol (CDP) for event management systems."
     }
+      */
   ],
   "experience": [
     {

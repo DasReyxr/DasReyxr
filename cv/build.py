@@ -5,6 +5,9 @@ data.json. Edita data.json y vuelve a correr este script:
 
     python3 build.py
 
+data.json acepta comentarios estilo JSONC: /* bloque */ y // linea,
+ademas de comas finales (trailing commas).
+
 Requiere: jinja2 (pip install jinja2 --break-system-packages) y pdflatex.
 """
 import json
@@ -39,8 +42,57 @@ def commajoin(items):
     return ", ".join(tex_escape(i) for i in items)
 
 
+def strip_jsonc(text):
+    """Quita /* ... */ y // ... (fuera de strings) y comas finales antes de ] o }."""
+    out = []
+    i, n = 0, len(text)
+    in_str = False
+    while i < n:
+        c = text[i]
+        if in_str:
+            out.append(c)
+            if c == "\\" and i + 1 < n:
+                out.append(text[i + 1])
+                i += 2
+                continue
+            if c == '"':
+                in_str = False
+            i += 1
+            continue
+        if c == '"':
+            in_str = True
+            out.append(c)
+            i += 1
+            continue
+        if text.startswith("/*", i):
+            j = text.find("*/", i + 2)
+            if j == -1:
+                raise ValueError("Comentario /* sin cerrar en data.json")
+            out.extend("\n" for ch in text[i:j] if ch == "\n")  # conserva numeros de linea
+            i = j + 2
+            continue
+        if text.startswith("//", i):
+            j = text.find("\n", i)
+            i = n if j == -1 else j
+            continue
+        if c in "]}":
+            k = len(out) - 1
+            while k >= 0 and out[k].isspace():
+                k -= 1
+            if k >= 0 and out[k] == ",":
+                del out[k]
+        out.append(c)
+        i += 1
+    return "".join(out)
+
+
+def load_data():
+    raw = (HERE / "data.json").read_text(encoding="utf-8")
+    return json.loads(strip_jsonc(raw))
+
+
 def build():
-    data = json.loads((HERE / "data.json").read_text(encoding="utf-8"))
+    data = load_data()
 
     env = Environment(
         loader=FileSystemLoader(str(HERE / "templates")),
