@@ -67,7 +67,11 @@ LinkedIn: \faLinkedin\ \href{\VAR{linkedin_url}}{\VAR{linkedin_display}}\par
 \cvsection{Embedded \& Software Projects}
 
 \BLOCK{ for p in projects }
+\BLOCK{ if p.course }
+\entrytitle{\VAR{p.title|tex}\hfill{\footnotesize{} \VAR{p.course|tex}}}
+\BLOCK{ else }
 \entrytitle{\VAR{p.title|tex}}
+\BLOCK{ endif }
 \small
 \VAR{p.description|tex}
 \vspace{0.4em}

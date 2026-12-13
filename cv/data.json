@@ -8,9 +8,7 @@
   "linkedin_url": "https://www.linkedin.com/in/dasreyes/",
   "linkedin_display": "linkedin.com/in/dasreyes",
   "cv_pdf_url": "https://github.com/DasReyxr/DasReyxr/raw/main/cv/DasCV.pdf",
-
   "summary": "Electronics engineering student specializing in embedded systems and low-level software. Hands-on experience with bare-metal STM32/ARM firmware, ESP32, FPGA/VHDL digital design, and Docker-based infrastructure. Comfortable working from register-level peripheral drivers up to Linux and Python automation tooling.",
-
   "education": [
     {
       "title": "Engineer in Electronics",
@@ -25,27 +23,48 @@
       "description": "Hands-on training in diagnostics, maintenance of mechatronic equipment, AutoCAD drafting, and CNC programming."
     }
   ],
-
   "projects": [
     {
       "title": "RISC-V Processor Core",
-      "description": "Designed and implemented a custom 32-bit RISC-V processor core in VHDL, synthesized and executed on an FPGA."
+      "description": "Designed and implemented a custom 32-bit RISC-V processor core in VHDL, synthesized and executed on an FPGA.",
+      "course": "Computer Architecture",
+      "course_es": "Arquitectura de Computadoras"
     },
     {
-      "title": "IEEE-754 Floating-Point Calculator",
-      "description": "Built a 32-bit IEEE-754 floating-point arithmetic unit in VHDL and ARM Assembly, with UART-based dynamic I/O."
+      "title": "IEEE-754 FP Calculator",
+      "description": "Built a 32-bit IEEE-754 floating-point arithmetic unit in VHDL and ARM Assembly, with UART-based dynamic I/O.",
+      "course": "Assembly Language",
+      "course_es": "Lenguaje Ensamblador"
     },
     {
       "title": "STM32 Bare-Metal Drivers",
-      "description": "Wrote register-level SPI drivers for ILI9341 and ST7735R TFT displays and integrated the XPT2046 resistive touch controller, working directly from datasheets."
+      "description": "Wrote register-level SPI drivers for ILI9341 and ST7735R TFT displays and integrated the XPT2046 resistive touch controller, working directly from datasheets.",
+      "course": "Embedded Systems",
+      "course_es": "Sistemas Embebidos"
+    },
+    // {
+    //   "title": "SCADA System for Industrial PLC",
+    //   "description": "Designed a low-cost SCADA system connecting a Linux-based industrial PLC to Node-RED for real-time HMI monitoring, with secure remote access over a WireGuard mesh VPN.",
+    //   "course": "Industrial Control",
+    //   "course_es": "Control Industrial"
+    // },
+    {
+      "title": "Orange Pi 4 Pro Robotic Arm Control",
+      "description": "Built a 4-servo robotic arm driven by an Orange Pi 4 Pro, controlled with a DualShock 4 gamepad and MediaPipe-based computer vision; designed the PCB and developed the control software.",
+      "course": "Embedded Linux Systems",
+      "course_es": "Sistemas Embebidos con Linux"
     },
     {
-      "title": "SCADA System for Industrial PLC",
-      "description": "Designed a low-cost SCADA system connecting a Linux-based industrial PLC to Node-RED for real-time HMI monitoring, with secure remote access over a WireGuard mesh VPN."
+      "title": "nRF905 RF Board",
+      "description": "Designed and fabricated a 911 MHz nRF905 RF board in KiCad as an auditing student in a graduate-level Signal Integrity course, applying RF layout and signal integrity practices.",
+      "course": "Signal Integrity and ATP",
+      "course_es": "Signal Integrity y ATP"
     },
     {
       "title": "Custom PCB & Power Hardware Design",
-      "description": "Designed minimum-system MCU development boards in KiCad, plus power electronics topologies with custom board layouts."
+      "description": "Designed minimum-system MCU development boards in KiCad, plus power electronics topologies with custom board layouts.",
+      "course": "Power Electronics",
+      "course_es": "Electrónica de Potencia"
     },
     {
       "title": "FPV Flight Controller Board Debugging",
@@ -60,7 +79,6 @@
       "description": "Developed Python and Playwright scrapers and automation tools using the Chrome DevTools Protocol (CDP) for event management systems."
     }
   ],
-
   "experience": [
     {
       "title": "Database & Systems Administrator",
@@ -81,18 +99,66 @@
       ]
     }
   ],
-
   "skills": [
-    {"category": "Programming", "items": ["C", "C++", "Python", "VBA"]},
-    {"category": "HDL & Assembly", "items": ["VHDL", "ARM Assembly"]},
-    {"category": "Embedded Systems", "items": ["STM32 (Cortex-M, HAL & register-level)", "ESP32/ESP8266", "PIC", "AVR"]},
-    {"category": "Protocols", "items": ["UART/USART", "SPI", "I2C", "CAN"]},
-    {"category": "Tools & OS", "items": ["KiCad", "Git", "Docker", "Linux", "STM32CubeIDE", "PlatformIO", "Node-RED", "Playwright", "Node.js"]}
+    {
+      "category": "Programming",
+      "items": [
+        "C",
+        "C++",
+        "Python",
+        "VBA"
+      ]
+    },
+    {
+      "category": "HDL & Assembly",
+      "items": [
+        "VHDL",
+        "ARM Assembly"
+      ]
+    },
+    {
+      "category": "Embedded Systems",
+      "items": [
+        "STM32 (Cortex-M, HAL & register-level)",
+        "ESP32/ESP8266",
+        "PIC",
+        "AVR"
+      ]
+    },
+    {
+      "category": "Protocols",
+      "items": [
+        "UART/USART",
+        "SPI",
+        "I2C",
+        "CAN"
+      ]
+    },
+    {
+      "category": "Tools & OS",
+      "items": [
+        "KiCad",
+        "Git",
+        "Docker",
+        "Linux",
+        "STM32CubeIDE",
+        "PlatformIO",
+        "Node-RED",
+        "Playwright",
+        "Node.js"
+      ]
+    }
   ],
-
   "languages": [
-    {"name": "English", "level": "B1 / Intermediate (Professional Reading & Writing)"}
+    {
+      "name": "English",
+      "level": "B1 / Intermediate (Professional Reading & Writing)"
+    }
   ],
-
-  "softskills": ["Team Leadership", "Technical Writing", "Project Coordination", "Troubleshooting"]
+  "softskills": [
+    "Team Leadership",
+    "Technical Writing",
+    "Project Coordination",
+    "Troubleshooting"
+  ]
 }

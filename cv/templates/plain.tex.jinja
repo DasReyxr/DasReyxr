@@ -37,7 +37,12 @@
 \BLOCK{ endfor }
 \section*{Embedded \& Software Projects}
 \BLOCK{ for p in projects }
+\BLOCK{ if p.course }
+\textbf{\VAR{p.title|tex}}\hfill \textbf{\VAR{p.course|tex}}\\
+\VAR{p.description|tex}
+\BLOCK{ else }
 \textbf{\VAR{p.title|tex}} --- \VAR{p.description|tex}
+\BLOCK{ endif }
 \BLOCK{ if not loop.last }
 
 \vspace{0.15em}
