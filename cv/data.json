@@ -25,11 +25,31 @@
   ],
   "projects": [
     {
+      "title": "SBC  Robotic Arm Control",
+      "description": "Built a 4-servo robotic arm driven by an Orange Pi 4 Pro, controlled with a DualShock 4 gamepad and MediaPipe-based computer vision; designed the PCB and developed the control software.",
+      "course": "Embedded Linux Systems",
+      "course_es": "Sistemas Embebidos con Linux"
+    },
+    {
+      "title": "nRF905 RF Board",
+      "description": "Designed and fabricated a 911 MHz nRF905 RF board in KiCad as an listener student in a graduate-level Signal Integrity course, applying RF layout and signal integrity practices.",
+      "course": "Signal Integrity and ATP",
+      "course_es": "Signal Integrity y ATP"
+    },
+
+    {
+      "title": "Flight Controller Board Debugging",
+      "course" : "Hobby", 
+      "description": "Assembled an FPV quadcopter running Betaflight on an STM32F103 flight controller; diagnosed and resolved hardware faults on non-standard clone boards."
+    },
+
+    /*
+    {
       "title": "RISC-V Processor Core",
       "description": "Designed and implemented a custom 32-bit RISC-V processor core in VHDL, synthesized and executed on an FPGA.",
       "course": "Computer Architecture",
       "course_es": "Arquitectura de Computadoras"
-    },
+    },*/
     {
       "title": "IEEE-754 FP Calculator",
       "description": "Built a 32-bit IEEE-754 floating-point arithmetic unit in VHDL and ARM Assembly, with UART-based dynamic I/O.",
@@ -51,27 +71,10 @@
     },
     */
     {
-      "title": "SBC  Robotic Arm Control",
-      "description": "Built a 4-servo robotic arm driven by an Orange Pi 4 Pro, controlled with a DualShock 4 gamepad and MediaPipe-based computer vision; designed the PCB and developed the control software.",
-      "course": "Embedded Linux Systems",
-      "course_es": "Sistemas Embebidos con Linux"
-    },
-    {
-      "title": "nRF905 RF Board",
-      "description": "Designed and fabricated a 911 MHz nRF905 RF board in KiCad as an listener student in a graduate-level Signal Integrity course, applying RF layout and signal integrity practices.",
-      "course": "Signal Integrity and ATP",
-      "course_es": "Signal Integrity y ATP"
-    },
-    {
       "title": "Custom PCB & Power Hardware Design",
       "description": "Designed minimum-system MCU development boards in KiCad, plus power electronics topologies with custom board layouts.",
       "course": "Power Electronics",
       "course_es": "Electrónica de Potencia"
-    },
-    {
-      "title": "Flight Controller Board Debugging",
-      "course" : "Hobby", 
-      "description": "Assembled an FPV quadcopter running Betaflight on an STM32F103 flight controller; diagnosed and resolved hardware faults on non-standard clone boards."
     },
 /*
     {
@@ -107,6 +110,8 @@
       ]
     }
   ],
+
+
   "skills": [
     {
       "category": "Programming",
@@ -118,19 +123,32 @@
       ]
     },
     {
-      "category": "HDL & Assembly",
-      "items": [
-        "VHDL",
-        "ARM Assembly"
-      ]
-    },
-    {
       "category": "Embedded Systems",
       "items": [
         "STM32 (Cortex-M, HAL & register-level)",
-        "ESP32/ESP8266",
         "PIC",
-        "AVR"
+        "FreeRTOS",
+        "Embedded Linux (Orange Pi)",
+        "DMA, Interrupts, Timers/PWM, ADC"
+      ]
+    },
+    {
+      "category": "PCB Design",
+      "items": [
+        "KiCad (schematic & layout, ERC/DRC)",
+        "Power Integrity & Decoupling",
+        "RF Layout",
+        "Signal Integrity",
+        "KiCad Python Scripting"
+      ]
+    },
+    {
+      "category": "Wireless & Comms",
+      "items": [
+        "Bluetooth",
+        "RF Communications",
+        "SIM / Cellular Modules",
+        "GPS"
       ]
     },
     {
@@ -138,18 +156,16 @@
       "items": [
         "UART/USART",
         "SPI",
-        "I2C",
-        "CAN"
+        "I2C"
       ]
     },
     {
       "category": "Tools & OS",
       "items": [
-        "KiCad",
         "Git",
         "Docker",
         "Linux",
-        "STM32CubeIDE",
+        "STM32CubeMX",
         "PlatformIO",
         "Node-RED",
         "Playwright",
@@ -157,6 +173,7 @@
       ]
     }
   ],
+  
   "languages": [
     {
       "name": "English",
